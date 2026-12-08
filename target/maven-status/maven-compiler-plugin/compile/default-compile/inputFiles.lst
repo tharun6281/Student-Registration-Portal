@@ -1,0 +1,10 @@
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/StudentPortalApplication.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/config/ApiConfiguration.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/ApiExceptionHandler.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/LoginRequest.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/Student.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/StudentController.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/StudentRepository.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/StudentRequest.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/StudentResponse.java
+/Users/tharun/Desktop/Student-Registration-Portal/backend/src/main/java/com/studentportal/student/StudentService.java

@@ -1,0 +1,15 @@
+com/studentportal/config/ApiConfiguration.class
+com/studentportal/student/StudentService$NotFoundException.class
+com/studentportal/student/StudentService$InvalidRequestException.class
+com/studentportal/StudentPortalApplication.class
+com/studentportal/student/StudentService.class
+com/studentportal/student/ApiExceptionHandler.class
+com/studentportal/config/ApiConfiguration$1.class
+com/studentportal/student/StudentService$UnauthorizedException.class
+com/studentportal/student/LoginRequest.class
+com/studentportal/student/StudentService$ConflictException.class
+com/studentportal/student/Student.class
+com/studentportal/student/StudentResponse.class
+com/studentportal/student/StudentController.class
+com/studentportal/student/StudentRequest.class
+com/studentportal/student/StudentRepository.class
